@@ -1,0 +1,90 @@
+body {
+  font-family: "Arial", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url("https://www.shutterstock.com/image-vector/star-universe-background-stardust-deep-600nw-1907210152.jpg");
+}
+
+.calculator {
+  background-color: #828c8d;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  width: 320px;
+}
+
+.calculator-display {
+  width: calc(100% - 20px); /* Adjust for padding */
+  height: 60px;
+  background-color: #222;
+  color: #f8fbee;
+  font-size: 2.5em;
+  text-align: right;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 5px;
+  box-sizing: border-box; /* Include padding in width */
+}
+
+.calculator-keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.calculator-keys button {
+  background-color: #555;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 20px;
+  font-size: 1.5em;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.calculator-keys button:hover {
+  background-color: #777;
+}
+
+.key-operator {
+  background-color: #f59342;
+}
+
+.key-operator:hover {
+  background-color: #d4742a;
+}
+
+.key-equal {
+  background-color: #28a745;
+  grid-column: 4 / 5; /* Spans across the 4th column */
+  grid-row: 4 / span 2; /* Spans across 2 rows */
+}
+
+.key-equal:hover {
+  background-color: #218838;
+}
+
+.key-zero {
+  grid-column: 1 / span 2; /* Spans across two columns */
+}
+.brk {
+  background-color: #aaaaaa;
+  border-style: groove;
+  border-bottom: #f59342;
+  box-sizing: content-box;
+}
+.mynn {
+  font-family: Impact;
+  border-style: groove;
+  border-top: #2b608d;
+  box-sizing: content-box;
+  background-color: #7490d2;
+  text-decoration: underline;
+  color: #fff;
+  max-width: 100%;
+  font-size: 50px;
+}
